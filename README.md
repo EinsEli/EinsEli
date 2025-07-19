@@ -21,7 +21,7 @@
 
 <h2 align="center">My skills and interests</h2>
 <pre>
-🌱 I'm like working with <a target="_blank" href="https://nextjs.org/">Next.js</a> and <a target="_blank" href="https://typescriptlang.org">TypeScript</a>
+🌱 I like working with <a target="_blank" href="https://nextjs.org/">Next.js</a> and <a target="_blank" href="https://typescriptlang.org">TypeScript</a>
 </pre>
 <pre>
 🧠 My interests are Linux, Web Development and Open Source Projects
