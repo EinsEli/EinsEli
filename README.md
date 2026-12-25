@@ -12,7 +12,7 @@
 
 <h2 align="center">About me</h2>
 <pre>
-📚 I'm currently studying Computer Science at <a target="_blank" href="https://www.karlsruhe.dhbw.de">DHBW Karlsruhe</a> and <a target="_blank" href="https://dmtech.de">dmTECH GmbH</a>
+📚 I'm currently working as a Software Developer at <a target="_blank" href="https://dmtech.de">dmTECH GmbH</a>
 </pre>
 <pre>
 📫 How to reach me: <a href="mailto:hello@einseli.me">hello@einseli.me</a>
@@ -24,7 +24,7 @@
 🌱 I like working with <a target="_blank" href="https://nextjs.org/">Next.js</a> and <a target="_blank" href="https://typescriptlang.org">TypeScript</a>
 </pre>
 <pre>
-🧠 My interests are Linux, Web Development and Open Source Projects
+🧠 My main interests are Web Development, Home-Labbing and Open Source Projects in general
 </pre>
 
 <h2 align="center">My GitHub Stats</h2>
