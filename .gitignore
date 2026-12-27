@@ -1,0 +1,5 @@
+.DS_Store
+
+# local Claude settings, never commit
+.claude/
+.mcp.json
